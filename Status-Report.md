@@ -4,3 +4,4 @@
 ![image](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_5/assets/94980037/41f9b2ef-3130-48b0-a696-0951bc877513)
 ![image](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_5/assets/94980037/f92a3aff-1063-4892-a2d4-b4f44f28378e)
 ***
+Planilha completa: https://docs.google.com/spreadsheets/d/1a6OQBLkNHUfGaGXKhKKacw-uaOg_YhzMjZjLlP_vMGA/edit?usp=sharing
