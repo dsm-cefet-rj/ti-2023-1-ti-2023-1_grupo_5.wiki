@@ -1,7 +1,6 @@
 ## Status Report 15/05/2023
-![image](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_5/assets/94980037/812a96fd-581c-4429-af0e-dd3a1f3ac96d)
-![image](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_5/assets/94980037/3c60756b-d6b9-4927-bc20-fd2fcde28002)
-![image](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_5/assets/94980037/41f9b2ef-3130-48b0-a696-0951bc877513)
-![image](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_5/assets/94980037/f92a3aff-1063-4892-a2d4-b4f44f28378e)
+![image](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_5/assets/94980037/8964350b-275f-4675-a1b6-735a5ceab0b1)
+![image](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_5/assets/94980037/fdcf5247-b873-4925-8356-b60a1aa9e808)
+![image](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_5/assets/94980037/321e0bf0-fa33-4fa2-9d8c-f18ca1eded60)
 ***
 Planilha completa: https://docs.google.com/spreadsheets/d/1a6OQBLkNHUfGaGXKhKKacw-uaOg_YhzMjZjLlP_vMGA/edit?usp=sharing
