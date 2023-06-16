@@ -21,3 +21,7 @@ O projeto adota uma arquitetura Layers (camadas) ou mais precisamente o estilo C
 * Observer:  Apesar de não ter esse tipo de funcionalidade, seria interessante quando diferentes partes do sistema de vendas estiver ciente das alterações em um objeto específico. Por exemplo, quando uma compra de um determinado produto é registrado, várias partes do sistema podem precisar ser notificadas, como o estoque, o departamento de envio, o departamento financeiro. Ou quando, para o mesmo exemplo, e o estoque atingir 20% de sua capacidade, aparecer uma mensagem alertando ao lojista sobre a baixa capacidade. 
 
 * Strategy: Embora não exista tal funcionalidade, seria útil para lidar com diferentes estratégias de cálculo de preços, descontos ou impostos, que variam dependendo da região.
+
+## Táticas arquiteturais
+
+## Implementação das Sugestões de Arquitetura
