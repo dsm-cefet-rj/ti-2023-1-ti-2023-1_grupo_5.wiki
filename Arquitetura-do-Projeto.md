@@ -6,4 +6,4 @@ O projeto adota uma arquitetura Layers (camadas) ou mais precisamente o estilo C
 * Front-end
 * Back-end
 
-![](https://drive.google.com/file/d/1AbXZYXIiNBl9euLxmCqLXdBiBtvoYu_t/view)
+![image](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_5/assets/104699228/f326e4e9-5d48-4884-aca3-a99994b095b2)
