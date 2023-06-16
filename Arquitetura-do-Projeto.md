@@ -17,6 +17,8 @@ O projeto adota uma arquitetura Layers (camadas) ou mais precisamente o estilo C
 
 ##  Arquitetura To - Be
 
+Acreditamos que a arquitetura usada no projeto está adequada, e não sugerimos alterações nessa parte.
+
 ## Padrões de Software Sugeridos:
 * Observer:  Apesar de não ter esse tipo de funcionalidade, seria interessante quando diferentes partes do sistema de vendas estiver ciente das alterações em um objeto específico. Por exemplo, quando uma compra de um determinado produto é registrado, várias partes do sistema podem precisar ser notificadas, como o estoque, o departamento de envio, o departamento financeiro. Ou quando, para o mesmo exemplo, e o estoque atingir 20% de sua capacidade, aparecer uma mensagem alertando ao lojista sobre a baixa capacidade. 
 
