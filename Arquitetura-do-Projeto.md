@@ -12,3 +12,5 @@ O projeto adota uma arquitetura Layers (camadas) ou mais precisamente o estilo C
 ## Padrões de Software Utilizados
 * Decorator: Presente na criação do carrinho de compras.
 * Singleton: Foi encontrado no front-end. É a utilização de apenas um store para a aplicação.
+
+# Arquitetura To - Be
