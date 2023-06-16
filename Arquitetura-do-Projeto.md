@@ -25,5 +25,5 @@ O projeto adota uma arquitetura Layers (camadas) ou mais precisamente o estilo C
 ## Táticas arquiteturais
 
 ## Sugestões de Arquitetura:
-* **Padronização de linguagem: ** Ao analisarmos o projeto podemos notar que foram utilizadas as linguagens js e jsx, ao utilizar os dois no mesmo projeto pode gerar uma certa confusão entre os desenvolvedores, acarretando em ambiguidades ou atrasos no projeto.
+* **Padronização de linguagem:** Ao analisarmos o projeto podemos notar que foram utilizadas as linguagens js e jsx, ao utilizar os dois no mesmo projeto pode gerar uma certa confusão entre os desenvolvedores, acarretando em ambiguidades ou atrasos no projeto.
 * **Implementação das autenticações:** Podemos notar que ate o presente momento as autenticações ainda não foram implementadas logo, o web site está totalmente desprotegido.
