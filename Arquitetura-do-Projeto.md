@@ -8,6 +8,8 @@ O projeto adota uma arquitetura Layers (camadas) ou mais precisamente o estilo C
 
 ![image](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_5/assets/104699228/084cfacf-fc6d-42fe-9d18-613fc8e5985a)
 
+A descrição das responsabilidades dos componentes está descrita na tabela abaixo:
+
 | Componente | Responsabilidades                                                                         |
 | --- | ---                                                                                              |
 | Pages | Contém o código responsável pela estrutura e funcionabilidade das páginas da aplicação.        |
