@@ -8,7 +8,14 @@ O projeto adota uma arquitetura Layers (camadas) ou mais precisamente o estilo C
 
 ![image](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_5/assets/104699228/084cfacf-fc6d-42fe-9d18-613fc8e5985a)
 
-
+| Componente | Responsabilidades                                                                         |
+| --- | ---                                                                                              |
+| Pages | Contém o código responsável pela estrutura e funcionabilidade das páginas da aplicação.        |
+| Components | Contém os elementos base que compõem diferentes páginas em torno da aplicação.            |
+| ReduxFeatures | Gerenciamento de estados no front-end através da biblioteca Redux.                     |
+| Models | Contém a configuração de diferentes categorias formadas no banco de dados utilizado (MongoDB) |
+| Routes | Onde ocorre definição das rotas utilizadas na comunicação da aplicação                        |
+| Database | Responsável pela conexão da aplicação com o banco de dados (MongoDB)                        |
 
 
 ## Padrões de Software Utilizados
@@ -27,5 +34,5 @@ Acreditamos que a arquitetura usada no projeto está adequada, e não sugerimos 
 ## Táticas arquiteturais
 
 ## Sugestões de Arquitetura:
-* **Padronização de linguagem:** Ao analisarmos o projeto podemos notar que foram utilizadas as linguagens js e jsx, ao utilizar os dois no mesmo projeto pode gerar uma certa confusão entre os desenvolvedores, acarretando em ambiguidades ou atrasos no projeto.
+* **Padronização de linguagem:** Ao analisarmos o projeto podemos notar que foram utilizadas o js e jsx, ao utilizar os dois no mesmo projeto pode gerar uma certa confusão entre os desenvolvedores, acarretando em ambiguidades ou atrasos no projeto.
 * **Implementação das autenticações:** Podemos notar que ate o presente momento as autenticações ainda não foram implementadas logo, o web site está totalmente desprotegido.
