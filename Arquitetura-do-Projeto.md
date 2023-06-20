@@ -54,3 +54,5 @@ A possibilidade de um usuário poder tentar se logar um número irrestrito de ve
 
 * **Remoção de código obsoleto:** Atualmente, existem pastas e arquivos que se tornaram obsoletos para a aplicação durante o desenvolvimento do projeto. A remoção destes se torna então crucial para uma organização própria da arquitetura.
 
+* **Controllers:** No back-end desempenhariam a função de consultar ou alterar os dados necessários e retornar um resultado por meio de uma resposta adequadamente formatada.
+
