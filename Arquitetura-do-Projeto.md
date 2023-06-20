@@ -36,11 +36,11 @@ Acreditamos que a arquitetura usada no projeto está adequada, e não sugerimos 
 ## Táticas arquiteturais
 
 ### Propostas de Performance do Projeto
- Remoção de código obsoleto:
+ * Remoção de código obsoleto:
 Atualmente, existem pastas e arquivos que se tornaram obsoletos para a aplicação durante o desenvolvimento do projeto. A remoção destes se torna então crucial para uma organização própria da arquitetura.
 
 ### Propostas de Segurança do Projeto
-* Proteção contra Ataques de força bruta: No estado atual a aplicação se encontra sem meios efetivos de evitar um ataque de força bruta, entre possíveis melhorias que poderiam ser aplicadas estão:
+ Proteção contra Ataques de força bruta: No estado atual a aplicação se encontra sem meios efetivos de evitar um ataque de força bruta, entre possíveis melhorias que poderiam ser aplicadas estão:
 
 * Impor o uso de diferentes tipos de caracteres ao registrar uma senha:
 No estado atual, é possível registrar senhas compostas, por exemplo, apenas de números ou caracteres em caixa baixa, senhas com menor variação de caracteres sofrem maiores riscos de proteção.
@@ -55,4 +55,4 @@ A possibilidade de um usuário poder tentar se logar um número irrestrito de ve
 
 ## Sugestões de Arquitetura:
 * **Padronização de linguagem:** Ao analisarmos o projeto podemos notar que foram utilizadas o js e jsx, ao utilizar os dois no mesmo projeto pode gerar uma certa confusão entre os desenvolvedores, acarretando em ambiguidades ou atrasos no projeto.
-* **Implementação das autenticações:** Podemos notar que ate o presente momento as autenticações ainda não foram implementadas logo, o web site está totalmente desprotegido.
+
