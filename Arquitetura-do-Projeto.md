@@ -41,13 +41,14 @@ Atualmente, existem pastas e arquivos que se tornaram obsoletos para a aplicaç�
 
 ### Propostas de Segurança do Projeto
 * Proteção contra Ataques de força bruta: No estado atual a aplicação se encontra sem meios efetivos de evitar um ataque de força bruta, entre possíveis melhorias que poderiam ser aplicadas estão:
--Impor o uso de diferentes tipos de caracteres ao registrar uma senha:
+
+* Impor o uso de diferentes tipos de caracteres ao registrar uma senha:
 No estado atual, é possível registrar senhas compostas, por exemplo, apenas de números ou caracteres em caixa baixa, senhas com menor variação de caracteres sofrem maiores riscos de proteção.
 
--Autenticação de usuário real:
+* Autenticação de usuário real:
 A imposição de tal tipo de autenticação, como por exemplo, em CAPTCHAs, aumenta a proteção da aplicação contra ataques de bots.
 
--Bloqueio de login após múltiplas tentativas:
+* Bloqueio de login após múltiplas tentativas:
 A possibilidade de um usuário poder tentar se logar um número irrestrito de vezes em um curto período de tempo facilita o uso de ataques de força bruta para acessar uma conta registrada, bloquear o login por um certo período de tempo após um número de tentativas pode ajudar a proteger contra esse tipo de ataque.
 
 
