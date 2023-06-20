@@ -36,7 +36,7 @@ Acreditamos que a arquitetura usada no projeto está adequada, e não sugerimos 
 ## Táticas arquiteturais
 
 ### Propostas de Performance do Projeto
-* Remoção de código obsoleto:
+ Remoção de código obsoleto:
 Atualmente, existem pastas e arquivos que se tornaram obsoletos para a aplicação durante o desenvolvimento do projeto. A remoção destes se torna então crucial para uma organização própria da arquitetura.
 
 ### Propostas de Segurança do Projeto
