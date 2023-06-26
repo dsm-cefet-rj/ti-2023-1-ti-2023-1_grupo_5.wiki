@@ -6,8 +6,7 @@ O projeto adota uma arquitetura Layers (camadas) ou mais precisamente o estilo C
 * Front-end
 * Back-end
 
-![image](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_5/assets/104699228/af27a990-91f3-42de-8f17-2859704d5f9d)
-
+https://drive.google.com/drive/my-drive?hl=pt-BR
 
 
 A descrição das responsabilidades dos componentes está descrita na tabela abaixo:
@@ -28,7 +27,11 @@ A descrição das responsabilidades dos componentes está descrita na tabela aba
 
 ##  Arquitetura To - Be
 
-![image](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_5/assets/104699228/6d853d5e-31d2-4e75-a226-54702dc680ed)
+
+https://drive.google.com/drive/my-drive?hl=pt-BR
+
+|Nova responsabilidade                                                                                         |
+| Controllers | Módulo responsável por interagir com os arquivos de modelo da aplicação                        |
 
 
 ## Padrões de Software Sugeridos:
