@@ -28,7 +28,7 @@ A descrição das responsabilidades dos componentes está descrita na tabela aba
 ##  Arquitetura To - Be
 
 
-https://drive.google.com/drive/my-drive?hl=pt-BR
+https://app.diagrams.net/#G1APaAzU1UqItJCZMpgO6ytsPl6N_y4jiA
 
 |Nova responsabilidade                                                                                         |
 | Controllers | Módulo responsável por interagir com os arquivos de modelo da aplicação                        |
