@@ -6,7 +6,7 @@ O projeto adota uma arquitetura Layers (camadas) ou mais precisamente o estilo C
 * Front-end
 * Back-end
 
-https://app.diagrams.net/#G1AbXZYXIiNBl9euLxmCqLXdBiBtvoYu_t
+https://viewer.diagrams.net/?tags=%7B%7D&highlight=0000ff&edit=_blank&layers=1&nav=1&title=C%C3%B3pia%20do%20Back-end.drawio#Uhttps%3A%2F%2Fdrive.google.com%2Fuc%3Fid%3D1APaAzU1UqItJCZMpgO6ytsPl6N_y4jiA%26export%3Ddownload
 
 
 A descrição das responsabilidades dos componentes está descrita na tabela abaixo:
@@ -28,7 +28,7 @@ A descrição das responsabilidades dos componentes está descrita na tabela aba
 ##  Arquitetura To - Be
 
 
-![](https://viewer.diagrams.net/?tags=%7B%7D&highlight=0000ff&edit=_blank&layers=1&nav=1&title=C%C3%B3pia%20do%20Back-end.drawio#Uhttps%3A%2F%2Fdrive.google.com%2Fuc%3Fid%3D1APaAzU1UqItJCZMpgO6ytsPl6N_y4jiA%26export%3Ddownload)
+https://viewer.diagrams.net/?tags=%7B%7D&highlight=0000ff&edit=_blank&layers=1&nav=1&title=C%C3%B3pia%20do%20Back-end.drawio#Uhttps%3A%2F%2Fdrive.google.com%2Fuc%3Fid%3D1APaAzU1UqItJCZMpgO6ytsPl6N_y4jiA%26export%3Ddownload
 
 Nova responsabilidade
 |Componente | Responsabilidade                                                                                 |
