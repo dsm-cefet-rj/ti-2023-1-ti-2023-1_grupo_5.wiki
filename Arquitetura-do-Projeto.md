@@ -6,7 +6,7 @@ O projeto adota uma arquitetura Layers (camadas) ou mais precisamente o estilo C
 * Front-end
 * Back-end
 
-https://drive.google.com/drive/my-drive?hl=pt-BR
+https://app.diagrams.net/#G1AbXZYXIiNBl9euLxmCqLXdBiBtvoYu_t
 
 
 A descrição das responsabilidades dos componentes está descrita na tabela abaixo:
