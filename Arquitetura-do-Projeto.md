@@ -6,7 +6,8 @@ O projeto adota uma arquitetura Layers (camadas) ou mais precisamente o estilo C
 * Front-end
 * Back-end
 
-![image](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_5/assets/104699228/2eca8b3f-dc0d-4920-bc88-6a10da79860f)
+![image](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_5/assets/104699228/a630d51b-ff9d-42d0-9cda-2c326441c1d9)
+
 
 
 A descrição das responsabilidades dos componentes está descrita na tabela abaixo:
