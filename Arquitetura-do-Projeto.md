@@ -59,9 +59,9 @@ A possibilidade de um usuário poder tentar se logar um número irrestrito de ve
 
 
 ## Propostas de Performance do Projeto:
-* **Padronização de linguagem:** Ao analisarmos o projeto podemos notar que foram utilizadas o js e jsx, ao utilizar os dois no mesmo projeto pode gerar uma certa confusão entre os desenvolvedores, acarretando em ambiguidades ou atrasos no projeto.
 
-* **Remoção de código obsoleto:** Atualmente, existem pastas e arquivos que se tornaram obsoletos para a aplicação durante o desenvolvimento do projeto. A remoção destes se torna então crucial para uma organização própria da arquitetura.
+
+* **Remoção de código obsoleto:** Atualmente, existem pastas e arquivos que se tornaram obsoletos para a aplicação durante o desenvolvimento do projeto. A remoção destes se torna então crucial para uma organização própria da arquitetura além de tornar a execução da aplicação mais rápida.
 
 
 
