@@ -25,9 +25,7 @@ A descrição das responsabilidades dos componentes está descrita na tabela aba
 
 
 ## Padrões de Software Utilizados
-* Decorator: Presente na criação do carrinho de compras.
-* Singleton: Foi encontrado no front-end. É a utilização de apenas um store para a aplicação.
-
+* Facade: Esse padrão estrutural foi identificado no arquivo main.jsx do Front-End, sendo utilizado como ponto de entrada para um sistema mais extenso.
 ##  Arquitetura To - Be
 
 ![image](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_5/assets/104699228/5798c770-daa3-4147-8df9-3b3f609a0f32)
@@ -42,11 +40,9 @@ Nova responsabilidade
 
 
 ## Padrões de Software Sugeridos:
-* Observer:  Apesar de não ter esse tipo de funcionalidade, seria interessante quando diferentes partes do sistema de vendas estiver ciente das alterações em um objeto específico. Por exemplo, quando uma compra de um determinado produto é registrado, várias partes do sistema podem precisar ser notificadas, como o estoque, o departamento de envio, o departamento financeiro. Ou quando, para o mesmo exemplo, e o estoque atingir 20% de sua capacidade, aparecer uma mensagem alertando ao lojista sobre a baixa capacidade. 
-
+* Flyweight: considerando que o sistema de vendas fique muito extenso, pode haver vários produtos com propriedades semelhantes, como nome, descrição, preço, categoria, entre outros. Nesse caso, é possível aplicar o padrão Flyweight para representar os produtos como objetos flyweight, compartilhando as informações comuns entre todas as instâncias.
+ 
 * Strategy: Embora não exista tal funcionalidade, seria útil para lidar com diferentes estratégias de cálculo de preços, descontos ou impostos, que variam dependendo da região.
-
-## Táticas arquiteturais
 
 ### Propostas de Segurança do Projeto
  Proteção contra Ataques de força bruta: No estado atual a aplicação se encontra sem meios efetivos de evitar um ataque de força bruta, entre possíveis melhorias que poderiam ser aplicadas estão:
@@ -67,5 +63,5 @@ A possibilidade de um usuário poder tentar se logar um número irrestrito de ve
 
 * **Remoção de código obsoleto:** Atualmente, existem pastas e arquivos que se tornaram obsoletos para a aplicação durante o desenvolvimento do projeto. A remoção destes se torna então crucial para uma organização própria da arquitetura.
 
-* **Controllers:** No back-end desempenhariam a função de consultar ou alterar os dados necessários e retornar um resultado por meio de uma resposta adequadamente formatada.
+
 
